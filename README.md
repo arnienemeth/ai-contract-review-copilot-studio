@@ -106,4 +106,4 @@ All contracts, companies and people in `sample-data/` are fictitious. The agent 
 
 ---
 
-**Ing. Arnold Németh – smartsolutions** · [smartsolutions-ai.eu](https://smartsolutions-ai.eu) · [GitHub](https://github.com/arnienemeth)
+**Ing. Arnold Németh –  [GitHub](https://github.com/arnienemeth)
